@@ -290,6 +290,12 @@ const profile = () => {
             </Button>
           </View>
           
+          <Text className='mt-6 mb-2 items-center justify-center' size='2xl' bold={true}>App Information</Text>
+          <View className="p-4 border border-transparent rounded-xl bg-dark-100 w-full gap-6 pb-6">
+            <Text className='self-center' color='white' bold={true} >Version: 4.5.1</Text>
+          </View>
+          
+          
         </ScrollView>
       </View>
     </View>    
