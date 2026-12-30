@@ -28,7 +28,7 @@ This project was built with mobile users in mind, utilizing native components, a
 
 
 ## 📦 **Deployment**
-This project is live! You can explore the dedicated website highlighting the app here and demo the app for yourself here: https://rf-blogapp.vercel.app/
+This platform is now deprecated. NodePoint (https://rf-nodepoint.vercel.app/) is the new updated version.
 
 ## 📧 **Contact**
 If you have any questions, suggestions, or would like to connect, feel free to reach out!
